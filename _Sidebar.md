@@ -22,7 +22,7 @@
 ---
 
 ## 🤽‍♂️ 그라운드룰
-[공통사항과 워크플로우](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki)  
+[공통사항과 워크플로우](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki/%EA%B3%B5%ED%86%B5%EC%82%AC%ED%95%AD%EA%B3%BC-%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0)  
 
 [스크럼과 코드리뷰 문화](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki)  
 
