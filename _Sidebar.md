@@ -1,0 +1,35 @@
+## Home
+## 🧾 백로그
+
+[프로젝트 바로가기](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki)
+
+---
+## 👨‍👨‍👧‍👦 그룹 미팅 기록
+<details>
+<summary>스크럼</summary>
+
+[1️⃣ N주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki)  
+
+</details>
+
+<details>
+<summary>회고록</summary>
+
+[📅 N주차 스프린트 회고](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki)
+
+</details>
+
+---
+
+## 🤽‍♂️ 그라운드룰
+[공통사항과 워크플로우](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki)  
+
+[스크럼과 코드리뷰 문화](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki)  
+
+[Github](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki)
+
+---
+## 💡 기획과 디자인
+[피그마(디자인)](https://www.figma.com/design/VvCjohk88TdbFzu4zgcols/SCHMA?node-id=238-581&t=FQy5X5s8CoGFRQOi-0)  
+
+---
