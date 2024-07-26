@@ -1,4 +1,6 @@
 ## Home
+[Home](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki)
+
 ## 🧾 백로그
 
 [프로젝트 바로가기](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki)
