@@ -26,7 +26,7 @@
 
 [스크럼과 코드리뷰 문화](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki)  
 
-[Github](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki)
+[Github Rules](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki/Github-Rules)
 
 ---
 ## 💡 기획과 디자인
