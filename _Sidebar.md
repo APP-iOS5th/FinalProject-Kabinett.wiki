@@ -33,5 +33,5 @@
 ---
 ## 💡 기획과 디자인
 [피그마(디자인)](https://www.figma.com/design/VvCjohk88TdbFzu4zgcols/SCHMA?node-id=238-581&t=FQy5X5s8CoGFRQOi-0)  
-
+[피그잼 (기획)](https://www.figma.com/board/V74V0Bd8dealJ7hzylvbJp/SCHMA?node-id=0-1&t=pS5sHxsgdOUhu6UN-0)
 ---
