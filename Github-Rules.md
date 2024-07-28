@@ -4,6 +4,7 @@
 - 기능 브랜치: Feature/<기능이름>
 - 리팩토링 브랜치: Refactor/<기능이름>
 - 테스트 브랜치: Test/<기능이름>
+- 리드미 업데이트: README/<수정내용>
 
 ## 📝 Commit Message Conventions
 대문자로 시작하고 머릿말과 메시지의 구분은 콜론공백(`: `)으로 한다.
