@@ -7,7 +7,7 @@
 
 ---
 ## 👨‍👨‍👧‍👦 그룹 미팅 기록
-[🥹 기획 회의](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki/%EA%B8%B0%ED%9A%8D%ED%9A%8C%EC%9D%98)
+[기획 회의](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki/%EA%B8%B0%ED%9A%8D%ED%9A%8C%EC%9D%98)
 
 <details>
 <summary>스크럼</summary>
