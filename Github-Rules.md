@@ -1,4 +1,9 @@
-## 🎋 Branch Conventions
+## ⛱️ Branch Strategy
+- main: 출시가능한 버전
+- develop: 기능의 개발과 테스트를 포함하는 브랜치
+- feature: 개발을 진행하는 브랜치
+
+## 🎋 Feature Branch Conventions
 용도와 기능 이름으로 브랜치 이름을 작성한다. 용도는 대문자로 시작하고, 용도와 기능을 슬래시`/`로 구분한다.
 
 - 기능 브랜치: Feature/<기능이름>
