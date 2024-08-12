@@ -1,1 +1,1 @@
-Copyright © 2022 SCHMA
+Copyright © 2024 Kabinett
