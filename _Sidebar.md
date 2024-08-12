@@ -10,16 +10,16 @@
 [기획 회의](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki/%EA%B8%B0%ED%9A%8D%ED%9A%8C%EC%9D%98)
 
 <details>
-<summary>스크럼</summary>
+<summary>스프린트 계획 회의록</summary>
 
-[1️⃣ N주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki)  
+[🗓️ 3주차 스프린트 계획 회의](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 
 </details>
 
 <details>
-<summary>스프린트 계획 회의록</summary>
+<summary>스크럼</summary>
 
-[🗓️ 3주차 스프린트 계획 회의](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
+[1️⃣ 3주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki)  
 
 </details>
 
