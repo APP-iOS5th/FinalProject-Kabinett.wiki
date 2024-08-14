@@ -26,7 +26,7 @@
 <details>
 <summary>회고록</summary>
 
-[📅 N주차 스프린트 회고](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki)
+[📅 3주차 스프린트 회고](https://github.com/APP-iOS5th/FinalProject-SCHMA/wiki)
 
 </details>
 
