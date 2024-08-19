@@ -20,7 +20,7 @@
 <details>
 <summary>스크럼</summary>
 
-[1️⃣ 1주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
+[1️⃣ 1주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/1주차-데일리-스크럼)  
 [2️⃣ 2주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/2주차-데일리-스크럼)  
 
 </details>
