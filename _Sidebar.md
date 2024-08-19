@@ -12,23 +12,23 @@
 <details>
 <summary>스프린트 계획 회의록</summary>
 
-[🗓️ 3주차 스프린트 계획 회의](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)  
-[🗓️ 4주차 스프린트 계획 회의](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/2주차-데일리-스크럼)
+[🗓️ 1주차 스프린트 계획 회의](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)  
+[🗓️ 2주차 스프린트 계획 회의](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/4주차-스프린트-계획-회의)
 
 </details>
 
 <details>
 <summary>스크럼</summary>
 
-[1️⃣ 3주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
-[2️⃣ 4주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/2주차-데일리-스크럼)  
+[1️⃣ 1주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
+[2️⃣ 2주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/2주차-데일리-스크럼)  
 
 </details>
 
 <details>
 <summary>회고록</summary>
 
-[📅 3주차 스프린트 회고](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+[📅 1주차 스프린트 회고](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 
 </details>
 
