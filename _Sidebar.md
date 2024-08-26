@@ -13,7 +13,7 @@
 <summary>스프린트 계획 회의록</summary>
 
 [🗓️ 1주차 스프린트 계획 회의](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/1주차-스프린트-계획-회의)  
-[🗓️ 2주차 스프린트 계획 회의](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/2주차-스프린트-계획-회의) 
+[🗓️ 2주차 스프린트 계획 회의](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/2주차-스프린트-계획-회의)  
 [🗓️ 3주차 스프린트 계획 회의](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/3주차-스프린트-계획-회의)
 
 </details>
