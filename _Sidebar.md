@@ -32,6 +32,7 @@
 
 [📅 1주차 스프린트 회고](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/1주차-회고록)  
 [📅 2주차 스프린트 회고](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/2주차-회고록)
+[📅 3주차 스프린트 회고](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/3주차-회고록)
 
 </details>
 
