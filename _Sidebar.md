@@ -24,7 +24,8 @@
 
 [1️⃣ 1주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/1주차-데일리-스크럼)  
 [2️⃣ 2주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/2주차-데일리-스크럼)  
-[3️⃣ 3주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/3주차-데일리-스크럼)
+[3️⃣ 3주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/3주차-데일리-스크럼)  
+[3️⃣ 4주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/4주차-데일리-스크럼)
 
 </details>
 
@@ -33,7 +34,8 @@
 
 [📅 1주차 스프린트 회고](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/1주차-회고록)  
 [📅 2주차 스프린트 회고](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/2주차-회고록)  
-[📅 3주차 스프린트 회고](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/3주차-회고록)
+[📅 3주차 스프린트 회고](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/3주차-회고록)  
+[📅 4주차 스프린트 회고](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/4주차-회고록)
 
 </details>
 
