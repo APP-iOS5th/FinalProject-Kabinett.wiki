@@ -39,6 +39,14 @@
 
 </details>
 
+
+<details>
+<summary>최종 보고서</summary>
+
+[최종보고서](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/최종 보고서)  
+
+</details>
+
 ---
 
 ## 🤽‍♂️ 그라운드룰
