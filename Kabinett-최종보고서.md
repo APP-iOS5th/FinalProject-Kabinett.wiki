@@ -77,7 +77,7 @@ Kabinett 앱은 주변 사람들과 함께 글이나 사진 등 소중한 추억
   - FireStorage를 사용하여 이미지 Contents들이 FireStore에는 URL 형태로 저장될 수 있도록 구현하였다.
   - 편지지, 우표, 편지봉투의 정보를 FireStorage에서 로딩한다.
 ## 프로필
-비즈니스 로직을 ViewModel과 UseCase로 분리하여 코드의 유지보수성을 높이고 성능을 개선하였습니다.
+* 비즈니스 로직을 ViewModel과 UseCase로 분리하여 코드의 유지보수성을 높이고 성능을 개선하였습니다.
   - UseCase 인터페이스를 구현한 Stub 객체를 사용하여 단위 테스트가 가능하도록 설계하였습니다.
   - Firebase의 익명 로그인 기능을 활용하였습니다.
   - Async/await를 통해 비동기적으로 Kabinett 넘버 목록(고유 ID)을 가져왔습니다.
