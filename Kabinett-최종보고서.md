@@ -71,6 +71,14 @@ Kabinett 앱은 주변 사람들과 함께 글이나 사진 등 소중한 추억
   - Send/Received/ToMe의 앱 사용자별 Collection을 생성하여, FireStore의 데이터 탐색 속도를 최대한 단축하고자 노력하였다.
   - FireStore의 문서 불러오기, 수정, 삭제의 기능이 사용되었다.
 
+* View
+  - @EnvironmentObject 등 다양한 Property Wrapper를 적절히 활용해 데이터 간 상태 조정을 용이하게 하였다.
+  - UIScreen, GeometryReader 를 사용해 기기 간 화면 사이즈를 동일하게 맞추었다.
+  - PreferenceKey 프로토콜을 사용해 뷰 내에 변화하는 값을 추적해 비율을 조정하였다.
+  - Kingfisher 외부 라이브러리를 활용해 편지함 내 이미지 데이터를 올바르게 불러왔다.
+  - UIKit의 Blur 기능을 활용해 다양한 View 에서 활용하도록 하였다.
+  - View 내 로직을 ViewBuilder으로 분리해 뷰 계층 구조를 명확히 구분하였다.
+
 ## 편지 쓰기 
 * BackEnd(?)
   - 편지 불러오기/편지 쓰기 기능의 메소드를 분리하여 각자 필요한 파라미터만 사용할 수 있도록 하였다. 이를 통해 view단에서 필요하지 않은 정보를 넘겨줄 필요가 없어졌다.
