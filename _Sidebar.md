@@ -43,7 +43,7 @@
 <details>
 <summary>최종 보고서</summary>
 
-[Kabinett 최종보고서](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/Kabinett-%EC%B5%9C%EC%A2%85%EB%B3%B4%EA%B3%A0%EC%84%9C)  
+[Kabinett 최종보고서](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/Kabinett-최종보고서)  
 
 </details>
 
