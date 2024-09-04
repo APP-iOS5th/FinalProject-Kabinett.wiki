@@ -11,7 +11,11 @@ Kabinett 앱은 주변 사람들과 함께 글이나 사진 등 소중한 추억
 2024.08. ~ 2024.09.
 # 주요 세부 동작 이미지
 # 주요 사용 기술
-- SwiftUI, UIKit, Combine, Firebase, Kingfisher
+- SwiftUI
+- UIKit
+- Combine
+- Firebase
+- Kingfisher
 - PHPicker  
 # 기능 설명
 ## 편지 보관함 
