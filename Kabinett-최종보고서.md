@@ -84,5 +84,6 @@ Kabinett 앱은 주변 사람들과 함께 글이나 사진 등 소중한 추억
   - Apple Login을 통해 ASAuthorization을 받아 로그인과 회원가입 절차를 구성하였다.
   - Combine의 AnyPublisher로 비동기 데이터 스트림을 관리하여 사용자의 상태를 실시간으로 반환합니다.
   - Resizable한 크롭 박스의 크기와 위치를 추적하여 사용자의 프로필 이미지를 크롭할 수 있습니다.
+  - `LicensePlist`를 통해 오픈소스 라이선스를 표기했습니다.
 
 # 느낀 점
