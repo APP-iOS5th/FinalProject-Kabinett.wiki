@@ -153,7 +153,7 @@ SwiftUI는 선언형 UI이기 때문에 MVC보다는 MVVM의 모델이 더 어�
      - (데이터 흐름 관리) <br> 
    ViewModel 간의 복잡한 데이터 흐름을 관리하는 데 어려움을 겪었습니다.<br>
    특히 ImagePickerViewModel, CustomTabViewModel, EnvelopeStampSelectionViewModel 간의 데이터 공유와 동기화가 필요했습니다.<br>
-   이를 해결하기 위해 LetterWriteModel이라는 중앙 데이터 모델을 만들고, dataSource 열거형을 추가하여 편지 데이터의 출처(fromLetterWriting 또는 fromImagePicker)를 구분했습니다.<br>
+   이를 해결하기 위해 LetterWriteModel에 중앙 데이터 모델을 만들고, dataSource 열거형을 추가하여 편지 데이터의 출처(fromLetterWriting 또는 fromImagePicker)를 구분했습니다.<br>
    이를 통해 각 ViewModel에서 일관된 데이터를 사용할 수 있게 되었고, 화면 전환 시 데이터 일관성을 유지할 수 있었습니다.
 
      - (비동기 이미지 처리) <br>
