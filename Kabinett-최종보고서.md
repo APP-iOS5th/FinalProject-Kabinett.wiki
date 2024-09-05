@@ -147,7 +147,7 @@ SwiftUI는 선언형 UI이기 때문에 MVC보다는 MVVM의 모델이 더 어�
  
   - 송:  
   - 윤원:  
-    - (Planing)  
+    - (Planning)  
   처음 개발 계획을 세울 때 더 세부적으로 세웠어야 했다.
 
     - (Design & Sizing)  
