@@ -147,7 +147,40 @@ SwiftUI는 선언형 UI이기 때문에 MVC보다는 MVVM의 모델이 더 어�
  
   - 송:  
   - 윤원:  
+
+
   - 정우:  
+     - (데이터 흐름 관리) <br> 
+   ViewModel 간의 복잡한 데이터 흐름을 관리하는 데 어려움을 겪었습니다.<br>
+   특히 ImagePickerViewModel, CustomTabViewModel, EnvelopeStampSelectionViewModel 간의 데이터 공유와 동기화가 필요했습니다.<br>
+   이를 해결하기 위해 LetterWriteModel이라는 중앙 데이터 모델을 만들고, dataSource 열거형을 추가하여 편지 데이터의 출처(fromLetterWriting 또는 fromImagePicker)를 구분했습니다.<br>
+   이를 통해 각 ViewModel에서 일관된 데이터를 사용할 수 있게 되었고, 화면 전환 시 데이터 일관성을 유지할 수 있었습니다.
+
+     - (비동기 이미지 처리) <br>
+   PhotosPickerItem에서 여러 이미지를 동시에 효율적으로 로드하는 과정이 필요했습니다.<br>
+   이를 위해 withThrowingTaskGroup을 사용하여 병렬 처리를 구현했습니다.<br>
+   구체적으로, loadImagesTask() 메서드에서 각 이미지 로딩을 별도의 task로 분리하여 동시에 처리하도록 했습니다.<br>
+   이 과정에서 메모리 사용량과 성능 사이의 균형을 맞추는 것에 중점을 두었습니다.
+
+     - (동적 UI 구현) <br>
+   디바이스의 안전 영역을 고려한 동적인 탭바 위치 조정이 필요했습니다.<br>
+   이를 해결하기 위해 GeometryReader와 safeAreaInsets를 활용했습니다.<br>
+   CustomTabBar 구조체에서 calculateYPosition 메서드를 구현하여 디바이스의 안전 영역에 따라 탭바의 위치를 동적으로 계산하도록 했습니다.<br>
+   이를 통해 다양한 iOS 디바이스에서 일관된 UI를 제공할 수 있었습니다.
+
+     - (복잡한 뷰 전환 관리) <br>
+   여러 화면 간의 복잡한 전환 흐름을 관리하는 것이 필요했습니다.<br>
+   이를 해결하기 위해 NavigationStack, fullScreenCover, sheet 등을 적절히 조합하여 사용했습니다.<br>
+   특히 CustomTabView에서 각 탭에 대한 별도의 NavigationPath를 관리하여 각 탭의 네비게이션 상태를 독립적으로 유지할 수 있도록 구현했습니다.
+
+     - (에러 처리와 사용자 피드백) <br>
+   비동기 작업에서의 에러 처리와 사용자에게 적절한 피드백을 제공하는 것이 필요했습니다.<br>
+   이를 위해 ImagePickerViewModel에 isLoading과 error 상태를 추가하고, 각 비동기 작업에서 이를 적절히 업데이트했습니다.<br>
+   예를 들어, saveImportingImage() 메서드에서 성공/실패에 따라 상태를 업데이트하고 사용자에게 피드백을 제공하도록 구현했습니다.
+
+     - 위의 어려움들을 해결하면서, 복잡한 기능을 가진 앱을 체계적으로 설계하고 효율적으로 구현하는 능력을 크게 향상시킬 수 있었습니다.
+
+
   - 도율:  
 
 # 느낀 점
