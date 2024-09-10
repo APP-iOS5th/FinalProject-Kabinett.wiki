@@ -27,7 +27,7 @@
 [2️⃣ 2주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/2주차-데일리-스크럼)  
 [3️⃣ 3주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/3주차-데일리-스크럼)  
 [4️⃣ 4주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/4주차-데일리-스크럼)  
-[5️⃣ 5주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/4주차-데일리-스크럼)  
+[5️⃣ 5주차 데일리 스크럼](https://github.com/APP-iOS5th/FinalProject-Kabinett/wiki/5주차-데일리-스크럼)  
 
 </details>
 
